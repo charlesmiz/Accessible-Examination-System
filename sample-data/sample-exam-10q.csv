@@ -1,0 +1,11 @@
+id,type,question,option_a,option_b,option_c,option_d,option_e,correct,spoken_question,spoken_a,spoken_b,spoken_c,spoken_d,spoken_e,image_description,marks,topic
+Q01,mcq,Which city is the Federal Capital Territory of Nigeria?,Lagos,Abuja,Kano,Port Harcourt,,B,,,,,,,,1,Nigerian Government
+Q02,mcq,Which organelle is known as the powerhouse of the eukaryotic cell because it generates most of the cell supply of adenosine triphosphate?,Ribosome,Golgi apparatus,Mitochondrion,Lysosome,,C,,,,,,,,1,Cell Biology
+Q03,truefalse,True or False: Nigeria became a republic in 1963.,True,False,,,,A,,,,,,,,1,Nigerian History
+Q04,mcq,What is the SI unit of electrical resistance?,Volt,Ampere,Ohm,Watt,,C,,,,,,,,1,Physics
+Q05,mcq,"In economics, what happens to the quantity demanded of a normal good when its price rises, assuming all other factors remain constant?",Quantity demanded decreases,Quantity demanded increases,Quantity demanded stays unchanged,Supply drops to zero,,A,,,,,,,,1,Economics
+Q06,mcq,Which river joins the River Niger at Lokoja in Kogi State?,River Ogun,River Benue,River Kaduna,River Cross,,B,,,,,,,,1,Nigerian Geography
+Q07,truefalse,True or False: Pure water boils at 100 degrees Celsius at standard atmospheric pressure.,True,False,,,,A,,,,,,,,1,Chemistry
+Q08,mcq,Which vitamin is primarily produced in human skin upon exposure to sunlight?,Vitamin A,Vitamin B12,Vitamin C,Vitamin D,,D,,,,,,,,1,Human Nutrition
+Q09,mcq,Which Nigerian author wrote the classic novel Things Fall Apart?,Wole Soyinka,Chinua Achebe,Chimamanda Ngozi Adichie,Ben Okri,,B,,,,,,,,1,Literature
+Q10,mcq,"In binary arithmetic, what is the decimal equivalent of the binary number 1010?",8,10,12,14,,B,,,,,,,,1,Computer Science

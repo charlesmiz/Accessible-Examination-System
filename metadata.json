@@ -1,0 +1,6 @@
+{
+  "name": "VoiceExam NG",
+  "description": "Offline-first accessible audio examination system for blind university candidates in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

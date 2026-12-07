@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>Q01</text></name>
+    <questiontext format="plain_text">
+      <text>Which city is the Federal Capital Territory of Nigeria?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>Lagos</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>Abuja</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Kano</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Port Harcourt</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q02</text></name>
+    <questiontext format="plain_text">
+      <text>Which organelle is known as the powerhouse of the eukaryotic cell because it generates most of the cell supply of adenosine triphosphate?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>Ribosome</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Golgi apparatus</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>Mitochondrion</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Lysosome</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>Q03</text></name>
+    <questiontext format="plain_text">
+      <text>True or False: Nigeria became a republic in 1963.</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q04</text></name>
+    <questiontext format="plain_text">
+      <text>What is the SI unit of electrical resistance?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>Volt</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Ampere</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>Ohm</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Watt</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q05</text></name>
+    <questiontext format="plain_text">
+      <text>In economics, what happens to the quantity demanded of a normal good when its price rises, assuming all other factors remain constant?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="100" format="plain_text">
+      <text>Quantity demanded decreases</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Quantity demanded increases</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Quantity demanded stays unchanged</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Supply drops to zero</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q06</text></name>
+    <questiontext format="plain_text">
+      <text>Which river joins the River Niger at Lokoja in Kogi State?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>River Ogun</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>River Benue</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>River Kaduna</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>River Cross</text>
+    </answer>
+  </question>
+  <question type="truefalse">
+    <name><text>Q07</text></name>
+    <questiontext format="plain_text">
+      <text>True or False: Pure water boils at 100 degrees Celsius at standard atmospheric pressure.</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="100" format="plain_text">
+      <text>true</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>false</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q08</text></name>
+    <questiontext format="plain_text">
+      <text>Which vitamin is primarily produced in human skin upon exposure to sunlight?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>Vitamin A</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Vitamin B12</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Vitamin C</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>Vitamin D</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q09</text></name>
+    <questiontext format="plain_text">
+      <text>Which Nigerian author wrote the classic novel Things Fall Apart?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>Wole Soyinka</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>Chinua Achebe</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Chimamanda Ngozi Adichie</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>Ben Okri</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Q10</text></name>
+    <questiontext format="plain_text">
+      <text>In binary arithmetic, what is the decimal equivalent of the binary number 1010?</text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <answer fraction="0" format="plain_text">
+      <text>8</text>
+    </answer>
+    <answer fraction="100" format="plain_text">
+      <text>10</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>12</text>
+    </answer>
+    <answer fraction="0" format="plain_text">
+      <text>14</text>
+    </answer>
+  </question>
+</quiz>

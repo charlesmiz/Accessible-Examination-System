@@ -1,0 +1,61 @@
+// VoiceExam NG Sample 10-Question Exam (Moodle GIFT)
+
+::Q01::Which city is the Federal Capital Territory of Nigeria? {
+  ~Lagos
+  =Abuja
+  ~Kano
+  ~Port Harcourt
+}
+
+::Q02::Which organelle is known as the powerhouse of the eukaryotic cell because it generates most of the cell supply of adenosine triphosphate? {
+  ~Ribosome
+  ~Golgi apparatus
+  =Mitochondrion
+  ~Lysosome
+}
+
+::Q03::True or False: Nigeria became a republic in 1963. {T}
+
+::Q04::What is the SI unit of electrical resistance? {
+  ~Volt
+  ~Ampere
+  =Ohm
+  ~Watt
+}
+
+::Q05::In economics, what happens to the quantity demanded of a normal good when its price rises, assuming all other factors remain constant? {
+  =Quantity demanded decreases
+  ~Quantity demanded increases
+  ~Quantity demanded stays unchanged
+  ~Supply drops to zero
+}
+
+::Q06::Which river joins the River Niger at Lokoja in Kogi State? {
+  ~River Ogun
+  =River Benue
+  ~River Kaduna
+  ~River Cross
+}
+
+::Q07::True or False: Pure water boils at 100 degrees Celsius at standard atmospheric pressure. {T}
+
+::Q08::Which vitamin is primarily produced in human skin upon exposure to sunlight? {
+  ~Vitamin A
+  ~Vitamin B12
+  ~Vitamin C
+  =Vitamin D
+}
+
+::Q09::Which Nigerian author wrote the classic novel Things Fall Apart? {
+  ~Wole Soyinka
+  =Chinua Achebe
+  ~Chimamanda Ngozi Adichie
+  ~Ben Okri
+}
+
+::Q10::In binary arithmetic, what is the decimal equivalent of the binary number 1010? {
+  ~8
+  =10
+  ~12
+  ~14
+}
